@@ -1,6 +1,4 @@
-当然可以！根据你提供的 Python 脚本，这个 README 可以简明介绍它的功能、使用方法和配置方式。下面是一个示例 `README.md` 文档：
 
-````markdown
 # Requirements File Generator
 
 一个简单的 Python 脚本，用于自动扫描项目中实际使用的 Python 包，并生成 `requirements.txt` 文件，方便环境依赖管理。
