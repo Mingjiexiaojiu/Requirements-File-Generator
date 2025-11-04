@@ -1,4 +1,3 @@
-
 # Requirements File Generator
 
 一个简单的 Python 脚本，用于自动扫描项目中实际使用的 Python 包，并生成 `requirements.txt` 文件，方便环境依赖管理。
